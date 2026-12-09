@@ -1,3 +1,22 @@
+## [4.10.1](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.10.0...4.10.1) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#444](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/444)) ([e46d022](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/e46d0226d3ea35e5edfd1e42d58cf105ab2ef429))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#450](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/450)) ([d63e6e7](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/d63e6e7fe3be957d5e7cc44b3d20ec18e6f02a4a))
+* **deps:** update gradle to v9.9.2 ([#442](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/442)) ([b64f89b](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/b64f89b8173f85ccc6b822d1c34dfcd1a70cc16b))
+* **deps:** update node.js to 26.14 ([#449](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/449)) ([dbd9ba9](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/dbd9ba9ed41be80384f9cca793169726cfd93f5c))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#451](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/451)) ([7a4e8a1](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/7a4e8a199517e152f750573e768b910e03c9e086))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#443](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/443)) ([87fe09f](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/87fe09f2196523bbc440eb88eaf1b23dea843f04))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#452](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/452)) ([f50b674](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/f50b67457da961c9983c88506e3876c4195e682b))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#447](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/447)) ([cfb672f](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/cfb672f85e26497b953444ee2f1300908a849a88))
+
 ## [4.10.0](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.9.0...4.10.0) (2026-11-27)
 
 ### Dependency updates
