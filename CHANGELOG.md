@@ -1,3 +1,15 @@
+## [4.11.0](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.10.1...4.11.0) (2026-12-19)
+
+### Dependency updates
+
+* **api-deps:** update ktor monorepo to v3.5.4 ([#459](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/459)) ([9b9aee6](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/9b9aee62aefac056938b95dea74c889cb78cd3c5))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#457](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/457)) ([37282b1](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/37282b110045270f1c3b9960422e91fd728b8c01))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#458](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/458)) ([6864a84](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/6864a84dc125cd70520d9ba2f469cae98f269e6e))
+* **deps:** update gradle to v9.9.4 ([#455](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/455)) ([7a6a9fa](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/7a6a9fa4f8e9df6090428cffcfc51827ba883637))
+* **deps:** update node.js to 26.15 ([#454](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/454)) ([78c317a](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/78c317aaf7deb09a7be3dd9598bb305f66a97d7a))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#453](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/453)) ([4f6bb60](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/4f6bb60431b4f3b51e3a529d96b3ec8e52658b2d))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#456](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/456)) ([ef4fe87](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/ef4fe871452e3ccba508c6c99328e91baab22e43))
+
 ## [4.10.1](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.10.0...4.10.1) (2026-12-09)
 
 ### Dependency updates
