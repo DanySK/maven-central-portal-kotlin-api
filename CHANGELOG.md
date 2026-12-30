@@ -1,3 +1,19 @@
+## [4.12.0](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.11.0...4.12.0) (2026-12-30)
+
+### Dependency updates
+
+* **api-deps:** update plugin openapi-generator to v7.29.0 ([#467](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/467)) ([5e11df5](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/5e11df54fa596f96d889a4eddf72ed5f4472618d))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#461](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/461)) ([87829dc](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/87829dcbc155f93ed9d9531a2a20bebc91e574ff))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#462](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/462)) ([de0c018](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/de0c0180a9498db2efe84c5a8abb6f6882a74402))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#466](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/466)) ([ca6291e](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/ca6291e4bbd8857684e860204381579b2cb87601))
+* **deps:** update plugin publishoncentral to v9.4.0 ([#460](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/460)) ([b0a2620](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/b0a262002c4266e40e9639f517623eec44b98b9c))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([#463](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/463)) ([18ab0c1](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/18ab0c177f008c394e36db9f32dc88ecdf77ed9c))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([#464](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/464)) ([6bb96c6](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/6bb96c61d0b0427b54121ab9de8509d8d36ea8c2))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([#465](https://github.com/DanySK/maven-central-portal-kotlin-api/issues/465)) ([a0536d7](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/a0536d7e3f796a40b06a599a0a685d252b7ae7c5))
+
 ## [4.11.0](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.10.1...4.11.0) (2026-12-19)
 
 ### Dependency updates
