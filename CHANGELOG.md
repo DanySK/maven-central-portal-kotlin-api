@@ -1,3 +1,13 @@
+## [4.12.1](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.12.0...4.12.1) (2026-12-31)
+
+### Documentation
+
+* update documentation ([cd6dd10](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/cd6dd10246ccc10f0437cca44670afba3bf45f09))
+
+### Build and continuous integration
+
+* disable non-dry deployments on Central ([4026d11](https://github.com/DanySK/maven-central-portal-kotlin-api/commit/4026d11ca2119dbb58de39e88f0cc744e50ead15))
+
 ## [4.12.0](https://github.com/DanySK/maven-central-portal-kotlin-api/compare/4.11.0...4.12.0) (2026-12-30)
 
 ### Dependency updates
